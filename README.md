@@ -40,7 +40,7 @@
 
 ## Following file and folders are generated:
 
-Playwright-Project-Setup-And-First-Test
+Playwright-Project-Setup-And-First-Test  
   .github/workflows/playwright.yml  
   node_modules  
   tests/example.spec.js  
@@ -58,14 +58,14 @@ The test scripts created are saved in the ./tests folder.
 
 ## To Run the test:
 
-1. npx playwright test
+1. npx playwright test  
 -- Runs all the test in headless mode and for all the projects in playwright.config.js file
 
-2. npx playwright test tests/OpenLoginPage.spec.js
+2. npx playwright test tests/OpenLoginPage.spec.js  
 -- Runs the specific test.
 
-3. npx playwright show-report
+3. npx playwright show-report  
 -- opens the generate html report
 
-4. npx playwright test --project=chromium --headed
+4. npx playwright test --project=chromium --headed  
 -- Runs all the tests in chromium project and in headed mode (browser is visible)
