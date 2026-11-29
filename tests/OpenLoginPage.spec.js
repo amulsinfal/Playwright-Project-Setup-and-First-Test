@@ -36,6 +36,13 @@ test('Verify URL and Password field are present on the EventHub login page', asy
     // Navigating to the website
     await page.goto('https://eventhub.rahulshettyacademy.com');
 
+    // Checking the Sign in to EventHub heading is still visible.
+    // Locating the header element
+    const headingLabelLocator = page.getByRole('heading', { name: 'Sign in to EventHub', exact: true })
+
+    // Expects page to have a heading with the name of Sign in to EventHub.
+    await expect(headingLabelLocator).toBeVisible()
+
     // Validating the website page title is correct.
     await expect(page).toHaveTitle('EventHub — Discover & Book Events');
 
